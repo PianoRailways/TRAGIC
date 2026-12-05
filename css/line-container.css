@@ -150,6 +150,9 @@
 .line-container[data-agency-name^="Verkehrsbetriebe Zürich"][data-line^="91"] { background: #D0B084; color: black; } /* AZZK */
 .line-container[data-agency-name^="Verkehrsbetriebe Zürichsee"] { background: #002e77; color: white; } /* VBZ */
 
+/* SZU (Auto) */
+.line-container[data-agency-name="Automobildienst SZU"] { background: #E62E25; color: #fff; }
+
 /* Stadtbus Winterthur */
 .line-container[data-agency-name="Stadtbus Winterthur"][data-line="1"] { background: #A8C42E; color: white; }
 .line-container[data-agency-name="Stadtbus Winterthur"][data-line="2"] { background: #E6000E; color: white; }
@@ -818,6 +821,7 @@
 /* SBB */
 .line-container[data-agency-name*="SBB"][data-line^="TER"],
 .line-container[data-agency-name*="SBB"][data-line^="S"],
+.line-container[data-agency-name*="Uetliberg"][data-line^="S"],
 .line-container[data-agency-name*="SBB"][data-line^="R"],
 .line-container[data-agency-name*="Schweizerische Bundesbahnen"][data-line^="TER"],
 .line-container[data-agency-name*="Schweizerische Bundesbahnen"][data-line^="S"],
@@ -855,6 +859,7 @@
  { background: #eb0000; color: white; font-style: italic; }
 
 .line-container[data-agency-name*="SBB"][data-line*="SN"],
+.line-container[data-agency-name*="Uetliberg"][data-line*="SN"],
 .line-container[data-agency-name*="SBB"][data-line*="REN"],
 .line-container[data-agency-name*="Schweizerische Bundesbahnen"][data-line*="SN"],
 .line-container[data-agency-name*="Schweizerische Bundesbahnen"][data-line*="REN"]
