@@ -102,16 +102,56 @@
 .line-container[data-agency-name^="Verkehrsbetriebe Zürich"][data-line="317"] { background: #46398e; color: white; }
 .line-container[data-agency-name^="Verkehrsbetriebe Zürich"][data-line="325"] { background: #e82788; color: white; }
 
-.line-container[data-agency-name^="Verkehrsbetriebe Zürich"], .line-container[data-agency-name^="Verkehrsbetriebe Zürich"] { background: white; color: black; }
+.line-container[data-agency-name^="Verkehrsbetriebe Zürich"] { background: white; color: black; }
 .line-container[data-agency-name*="Zürich"][data-line="E"] { background: white; color: black; border: solid 1px rgb(144,190,227); }
 .line-container[data-agency-name^="Forchbahn"][data-line="18"] { background: #E94F35; color: white; }
 
 .line-container[data-agency-name^="Verkehrsbetriebe Zürich"][data-line^="N"] {color:rgb(255,242,0); background-color:rgb(0,0,0);} /* VBZ Nachtnetz */
 
+.line-container[data-line="4/11"][data-agency-name="Verkehrsbetriebe Zürich"] {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+    background: linear-gradient(to top left,#008d36 50.5%, #663399 49.5%);
+    border-radius: 2px;
+    overflow: hidden;
+    padding: 0 !important;
+    vertical-align: middle;
+}
+
+.line-container[data-line="4/11"][data-agency-name="Verkehrsbetriebe Zürich"] .line {
+    display: none;
+}
+
+.line-container[data-line="4/11"][data-agency-name="Verkehrsbetriebe Zürich"]::after {
+    content: "4";
+    position: absolute;
+    top: 1px;
+    left: 8px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.line-container[data-line="4/11"][data-agency-name="Verkehrsbetriebe Zürich"]::before {
+    content: "11";
+    position: absolute;
+    bottom: 1px;
+    right: 8px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1;
+}
 /* Verkehrsbetriebe Glattal */
 .line-container[data-agency-name*="Glattal"] { background: #90c53e; color: white; }
 .line-container[data-agency-name^="Verkehrsbetriebe Zürich"][data-line^="91"] { background: #D0B084; color: black; } /* AZZK */
 .line-container[data-agency-name^="Verkehrsbetriebe Zürichsee"] { background: #002e77; color: white; } /* VBZ */
+
+/* SZU (Auto) */
+.line-container[data-agency-name="Automobildienst SZU"] { background: #E62E25; color: #fff; }
 
 /* Stadtbus Winterthur */
 .line-container[data-agency-name="Stadtbus Winterthur"][data-line="1"] { background: #A8C42E; color: white; }
@@ -359,6 +399,7 @@
 .line-container[data-agency-name*="Verkehrsbetriebe Bern"][data-line="10"] { background: rgb(66,148,75); color: white; }
 .line-container[data-agency-name*="Verkehrsbetriebe Bern"][data-line="11"] { background: rgb(85,184,234); color: white; }
 .line-container[data-agency-name*="Verkehrsbetriebe Bern"][data-line="12"] { background: rgb(230,151,54); color: white; }
+.line-container[data-agency-name*="Verkehrsbetriebe Bern"][data-line="15"] { background: rgb(66,148,75); color: white; }
 .line-container[data-agency-name*="Verkehrsbetriebe Bern"][data-line="16"] { background: rgb(112,185,171); color: white; }
 .line-container[data-agency-name*="Verkehrsbetriebe Bern"][data-line="17"] { background: rgb(176,170,55); color: white; }
 .line-container[data-agency-name*="Verkehrsbetriebe Bern"][data-line="18"] { background: rgb(102,96,34); color: white; }
@@ -474,31 +515,55 @@
 
 .line-container[data-agency-name^="BLS"][data-line^="ATZ"] { color: #A0E100; background: #0028a0; }
 /* Travys */  
-.line-container[data-agency-name*="Yverdon-Ste-Croix"]{ background: #C8102E; color: white; } /* Grundsetup */
+.line-container[data-agency-name*="Yverdon-Ste-Croix"],
+.line-container[data-agency-name*="TRAVYS"]
+{ background: #C8102E; color: white; } /* Grundsetup */
 
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="601"]{ background:#E30A13;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="602"]{ background:#436AB1;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="603"]{ background:#7EBA28;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="604"]{ background:#F49700;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="605"]{ background:#914292;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="606"]{ background:#629F97;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="611"]{ background:#629F97;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="613"]{ background:#2FADDB;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="615"]{ background:#95C23D;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="685"]{ background:#C24A95;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="686"]{ background:#EC7A33;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="691"]{ background:#E30613;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="692"]{ background:#3D519F;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="693"]{ background:#1EA238;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line*="Spé"]{ background:#006699;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="11"]{ background:#8E6A39;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="12"]{ background:#991914;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="E05"]{ background:#000000;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="HLP"]{ background:#AD8787;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="N1"]{ background:#EEC41A;}
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="N2"]{ background:#00F6FF;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="601"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="601"]{ background:#E30A13;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="602"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="602"]{ background:#436AB1;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="603"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#7EBA28;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="604"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#F49700;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="605"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#914292;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="606"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#629F97;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="611"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#629F97;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="613"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#2FADDB;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="615"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#95C23D;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="685"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#C24A95;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="686"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#EC7A33;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="691"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#E30613;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="692"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#3D519F;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="693"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#1EA238;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line*="Spé"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#006699;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="11"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#8E6A39;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="12"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#991914;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="E05"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#000000;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="HLP"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#AD8787;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="N1"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#EEC41A;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-raw-line="N2"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#00F6FF;}
 
-.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-mode="RAIL"]{ background:#FF97A4;}
+.line-container[data-agency-name*="Yverdon-Ste-Croix"][data-mode="RAIL"],
+.line-container[data-agency-name*="TRAVYS"][data-raw-line="603"]{ background:#FF97A4;}
 /* TransN */
 .line-container[data-agency-name*="Neuchâtel"]{background: #7BB600; color:black;}
 .line-container[data-agency-name*="Neuchâtel"][data-mode="FERRY"]{background: #006072; color:#ffbf00; border:#1a6ea8 solid 1px;}
@@ -582,6 +647,23 @@
 .line-container[data-agency-name*="Busland"][data-line="493"] { background: rgb(129,27,78); color: white;}
 
 /* Bus Hergiswil (es fährt Auto AG Rothenbrg) */
+@keyframes auto-ag-rothenburg-colors {
+  0% {background: #FFF101;color: black;}
+  25% {background: #008FC5;color: white;}
+  50% {background: #DB3C36;color: white;}
+  75% {background: #009252;color: white;}
+  100% {background: #FFF101;color: black;}}
+
+.line-container[data-agency-name="Auto AG Rothenburg"] {animation: auto-ag-rothenburg-colors 16s infinite ease-out;}
+
+@media (prefers-reduced-motion: reduce) {
+  .line-container[data-agency-name="Auto AG Rothenburg"] {
+    animation: none;
+    background: #FFF101;
+    color: black;
+  }
+}
+
 .line-container[data-agency-name="Auto AG Rothenburg"][data-line="381"] {background: #0D92D3; color: white;}
 .line-container[data-agency-name="Auto AG Rothenburg"][data-line="382"] {background: #C73834; color: white;}
 
@@ -740,6 +822,7 @@
 /* SBB */
 .line-container[data-agency-name*="SBB"][data-line^="TER"],
 .line-container[data-agency-name*="SBB"][data-line^="S"],
+.line-container[data-agency-name*="Uetliberg"][data-line^="S"],
 .line-container[data-agency-name*="SBB"][data-line^="R"],
 .line-container[data-agency-name*="Schweizerische Bundesbahnen"][data-line^="TER"],
 .line-container[data-agency-name*="Schweizerische Bundesbahnen"][data-line^="S"],
@@ -777,6 +860,7 @@
  { background: #eb0000; color: white; font-style: italic; }
 
 .line-container[data-agency-name*="SBB"][data-line*="SN"],
+.line-container[data-agency-name*="Uetliberg"][data-line*="SN"],
 .line-container[data-agency-name*="SBB"][data-line*="REN"],
 .line-container[data-agency-name*="Schweizerische Bundesbahnen"][data-line*="SN"],
 .line-container[data-agency-name*="Schweizerische Bundesbahnen"][data-line*="REN"]
@@ -1166,4 +1250,4 @@
 .line-container[data-agency-name="European Sleeper"] { background: #40002c; color: white; } /* European Sleeper */
 
 /* Belgien */
-.line-container[data-agency-name*="SNCB"] { background: #006ab3; color: white; } /* SNCB * //
+.line-container[data-agency-name*="SNCB"] { background: #006ab3; color: white; } /* SNCB */
