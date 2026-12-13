@@ -1125,7 +1125,9 @@
 .line-container[data-agency-name="RATP"][data-line="T14"] { background:#ffffff;color:black; box-shadow: inset 0 3.5px 0 #00A092, inset 0 -3.5px 0 #00A092; }
 .line-container[data-agency-name="RATP"][data-line="C1"] { background:#ffffff;color:black; box-shadow: inset 0 3.5px 0 #3C91DC, inset 0 -3.5px 0 #3C91DC; }
 /* SNCF – TER Linien */
-.line-container[data-agency-name="SNCF VOYAGEURS"][data-line^="TER"] {
+.line-container[data-agency-name="SNCF VOYAGEURS"][data-line^="TER"],
+.line-container[data-agency-name="Trains Express Régionaux"][data-line^="TER"]
+ {
   background: #004b87; color: white;
 }
 
