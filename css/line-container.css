@@ -525,7 +525,7 @@
 .line-container[data-agency-name*="Biel"][data-line="70"] { background: #296E88; color: white; }
 .line-container[data-agency-name*="Biel"][data-line="71"] { background: #860043; color: white; }
 
-.line-container[data-agency-name="BLS"],.line-container[data-agency-id="33"] { background: #A0E100; color: #0028a0; } /* BLS */
+.line-container[data-agency-name^="BLS"],.line-container[data-agency-id="33"] { background: #A0E100; color: #0028a0; } /* BLS */
 .line-container[data-line="GPX"] { background: #0f437a; color: #c2a84c; }
 
 .line-container[data-agency-name^="BLS"][data-line^="ATZ"] { color: #A0E100; background: #0028a0; }
