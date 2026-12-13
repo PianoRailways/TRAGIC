@@ -403,6 +403,8 @@
 .line-container[data-agency-name*="Auto AG Uri"][data-line="493"] { background: #1D1D1B; color: white; }
 .line-container[data-agency-name*="Auto AG Uri"][data-line="310"] { background: #FFDF00; color: white; }
 .line-container[data-agency-name*="Auto AG Uri"][data-line="162"] { background: #FFDF00; color: white; }
+/* Auto AG Schwyz SZ*/
+.line-container[data-agency-name*="Auto AG Schwyz"] { background: white; color: #D7182A; }
 /* Bernmobil + RBS */
 .line-container[data-agency-name*="Verkehrsbetriebe Bern"][data-line^="3"] { background: #AABDC7; color: white; }
 .line-container[data-agency-name*="Verkehrsbetriebe Bern"][data-line^="6"] { background: rgb(56,127,196); color: white; }
